@@ -81,7 +81,7 @@ The Department of Mathematics contributes to the B.Tech., M.Tech., and MCA progr
 
 I use GitHub to explore, develop and share educational and computational projects related to mathematics, programming, data analysis and machine learning.
 
-- **GitHub:** Add your GitHub profile URL
+- **GitHub:** [GitHub profile URL](https://github.com/JobinMecheril)
 - **Institution:** SAINTGITS College of Engineering
 - **Department:** Mathematics
 
